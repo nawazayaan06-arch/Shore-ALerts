@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "shorealerts",
+  "version": "1.0.0",
+  "name": "Shore SMP Donation Alerts",
+  "environment": "client",
+  "entrypoints": { "client": ["shore.alerts.ShoreAlerts"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
